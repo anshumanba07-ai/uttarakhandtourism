@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://uttarakhand-tourism.com/</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80</image:loc>
+      <image:title>Uttarakhand Himalayas Panorama</image:title>
+      <image:caption>Snow-capped Himalayan peaks in Uttarakhand</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80</image:loc>
+      <image:title>Himalayan Mountain Range</image:title>
+      <image:caption>Majestic mountain views in Uttarakhand</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/destinations/nainital</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1626010448982-4d629b1a0154?w=800&q=80</image:loc>
+      <image:title>Nainital Lake View</image:title>
+      <image:caption>Beautiful Naini Lake surrounded by hills</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/destinations/mussoorie</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800&q=80</image:loc>
+      <image:title>Mussoorie Hill Station</image:title>
+      <image:caption>The Queen of Hills - Mussoorie</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/destinations/auli</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80</image:loc>
+      <image:title>Auli Ski Resort</image:title>
+      <image:caption>Snow-covered slopes in Auli</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/destinations/jim-corbett</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1549366021-9f761d450615?w=800&q=80</image:loc>
+      <image:title>Jim Corbett National Park</image:title>
+      <image:caption>Wildlife in Jim Corbett National Park</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/char-dham/kedarnath</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1561361058-4c1e8a0b0049?w=800&q=80</image:loc>
+      <image:title>Kedarnath Temple</image:title>
+      <image:caption>Ancient Kedarnath Temple in Himalayas</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/char-dham/badrinath</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1561361058-4c1e8a0b0049?w=800&q=80</image:loc>
+      <image:title>Badrinath Temple</image:title>
+      <image:caption>Sacred Badrinath Temple</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://uttarakhand-tourism.com/destinations/valley-of-flowers</loc>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80</image:loc>
+      <image:title>Valley of Flowers</image:title>
+      <image:caption>Colorful alpine flowers in Valley of Flowers</image:caption>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,21 @@
+{
+  "name": "Uttarakhand - Discover Devbhoomi",
+  "short_name": "Uttarakhand",
+  "description": "Official tourism portal for Uttarakhand - Explore the mystical land of Devbhoomi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#c75b39",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "tourism", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr"
+}
